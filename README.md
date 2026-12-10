@@ -121,4 +121,4 @@ myst build --html
 ```
 **Colaboradores:**
 - Natalia Alvarado — [GitHub](https://github.com/paolacorr67-ctrl)
-- Luis Cabarcas Romero — [GitHub](https://github.com/paolacorr67-ctrl](https://github.com/luencaro))
+- Luis Cabarcas Romero — [GitHub](https://github.com/luencaro)
