@@ -119,3 +119,6 @@ myst start --keep-host --server-port 3100
 ```bash
 myst build --html
 ```
+**Colaboradores:**
+- Natalia Alvarado — [GitHub](https://github.com/paolacorr67-ctrl)
+- Luis Cabarcas Romero — [GitHub](https://github.com/paolacorr67-ctrl](https://github.com/luencaro))
